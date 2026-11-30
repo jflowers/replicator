@@ -2,8 +2,10 @@
 # =======
 # One-click release via workflow_dispatch. The pipeline itself lives in
 # jflowers/ship's go-release.yml, shared with the other unbound-force Go
-# tools: a settings check (signing needs all of the MACOS_* secrets or
-# none; a partial set fails before anything is tagged), org-infra
+# tools: a settings check (signing needs MACOS_SIGN_P12,
+# MACOS_SIGN_PASSWORD and the three MACOS_NOTARY_* secrets — all five or
+# none, a partial set fails before anything is tagged; the signing
+# identity is derived from the .p12), org-infra
 # preflight (semver, tag uniqueness, CI on HEAD, unreleased commits,
 # annotated tag), GoReleaser with cosign and SBOMs, Developer ID signing
 # + notarization of the darwin archives, then the cask (every sha256 from

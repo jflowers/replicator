@@ -439,8 +439,10 @@ gaze and the other Go tools use. `.github/workflows/release.yml`
 only calls it (`workflow_dispatch` with a `tag` input, e.g.
 `gh workflow run release.yml -f tag=v1.2.3`). Ship runs:
 
-1. `settings`: signing needs all six `MACOS_*` secrets or
-   none; a partial set fails before anything is tagged.
+1. `settings`: signing needs the five signing secrets
+   (`MACOS_SIGN_P12`, `MACOS_SIGN_PASSWORD`, the three `MACOS_NOTARY_*`)
+   or none; a partial set fails before anything is tagged. The signing
+   identity is derived from the `.p12`.
 2. `preflight` (`complytime/org-infra`): semver (pre-release
    suffixes allowed), tag uniqueness, CI on HEAD
    (`Build and Test`, `Standardized CI / Run linters`),
