@@ -13,7 +13,7 @@ import (
 
 // ci.yml's scope job calls jflowers/ship's pr-scope.yml, pinned by full
 // SHA; ship owns and tests the classifier. Its code output is 'false'
-// only for Dewey learnings PRs and gh-hud toolkit rollouts.
+// only for Dewey learnings PRs and toolkit rollout PRs.
 var shipScopeRE = regexp.MustCompile(`(?m)^\s+uses:\s*jflowers/ship/\.github/workflows/pr-scope\.yml@[0-9a-f]{40}(\s+#.*)?$`)
 
 // TestCIGatingWorkflows_StructureEnforcesChoreSkip pins the job graph:

@@ -53,7 +53,7 @@ Two GitHub Actions behaviors constrain the design (issue #182):
 
 - Gating `ci_dependencies.yml` (not required, comparatively
   cheap; revisit separately if wanted).
-- Adding replicator to gh-hud's `[auto_merge]` repos (separate
+- Adding replicator to the auto-merge repos list (separate
   decision referenced by issue #182).
 - Generalizing the skip to other path sets (the design permits
   growth; only the learnings path is configured).

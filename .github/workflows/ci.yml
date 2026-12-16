@@ -3,7 +3,7 @@
 # Continuous integration pipeline. Runs on push to main and pull
 # requests. A scope job (jflowers/ship's pr-scope.yml) decides whether
 # the expensive jobs run: chore pull requests -- Dewey learnings and
-# gh-hud toolkit rollouts -- skip them and get a gitleaks scan instead;
+# toolkit rollout PRs -- skip them and get a gitleaks scan instead;
 # pushes to main always run everything. Validates code quality (vet,
 # govulncheck), runs tests with race detection, enforces per-package
 # coverage ratchets, verifies the binary builds, and runs the org's
@@ -27,7 +27,7 @@ concurrency:
 
 jobs:
   # code == 'false' only for pull requests whose files are all Dewey
-  # learnings, or a gh-hud toolkit rollout; 'true' for everything else.
+  # learnings, or a toolkit rollout PR; 'true' for everything else.
   scope:
     uses: jflowers/ship/.github/workflows/pr-scope.yml@89679f740f9a24b84eeb70d28ccefec616313f01 # v0.13.0
     permissions:

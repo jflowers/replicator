@@ -2,7 +2,7 @@
 
 Dewey learnings PRs (`chore(dewey): store learnings from ...`, branches
 `chore/dewey-learnings-*`) only add Markdown files under
-`.uf/dewey/learnings/`. gh-hud opens them from the fleet's checkouts and
+`.uf/dewey/learnings/`. Automation opens them from the fleet's checkouts and
 uf-divisor approves them when every file is a learning. Nothing in them
 can break a build or a test, yet each one runs the repo's full
 CI on every push and every update from main. On 2026-11-24, gaze had 16
@@ -13,10 +13,10 @@ In a repo that requires branches to be up to date (branch protection on
 `main` has `strict: true`), the merge train lands these PRs one at a
 time: update from main, wait for full CI, merge, repeat. Skipping CI
 for learnings-only PRs collapses that wait to a couple of minutes.
-replicator is not in gh-hud's `[auto_merge]` repos yet, so its approved
+replicator is not in the auto-merge repos list yet, so its approved
 learnings PRs wait for a hand merge regardless -- once CI is skipped
-for them, adding replicator there would let them land on their own (a
-gh-hud-side follow-up, outside this repo).
+for them, adding replicator there would let them land on their own (an
+auto-merge-side follow-up, outside this repo).
 
 Workflow-level `paths-ignore` cannot be used: these workflows provide
 required checks, and a workflow that does not run never reports them,
@@ -147,7 +147,7 @@ org constitution v1.1.0.
 
 This change modifies CI workflow files, branch-protection
 configuration, and a Go regression test only. No MCP tools,
-inter-agent communication, or tool outputs are affected. gh-hud and
+inter-agent communication, or tool outputs are affected. The automation and
 uf-divisor continue to operate on learnings PRs exactly as before;
 they simply wait on different (faster) check names.
 

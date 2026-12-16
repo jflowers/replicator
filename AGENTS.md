@@ -114,7 +114,7 @@ non-negotiable.
   job calls `jflowers/ship`'s `pr-scope.yml`, whose `code`
   output is `'false'` only for chore pull requests: every
   changed file a `.md` under `.uf/dewey/learnings/`, or a
-  gh-hud toolkit rollout (author `jflowers`, branch
+  toolkit rollout PR (author `jflowers`, branch
   `chore/toolkit-*`, every file under `.opencode/`). Those
   skip `Build and Test` and `Standardized CI` and get a
   `Gitleaks` scan of their commits instead; pushes to `main`
