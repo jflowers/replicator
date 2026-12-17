@@ -36,7 +36,7 @@ project command file: `.opencode/commands/uf.review-council.md`.
 
 ## Language & Toolchain
 
-- Go 1.26.9+
+- Go 1.26.12+
 - SQLite via `modernc.org/sqlite` (pure Go, no CGo)
 - CLI via `cobra`
 - Tests via `go test` (stdlib)
