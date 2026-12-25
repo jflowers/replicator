@@ -68,7 +68,8 @@ get_repo_root() {
     fi
 
     # Final fallback to script location
-    local script_dir="$(CDPATH="" cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+    local script_dir
+    script_dir="$(CDPATH="" cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)" || return 1
     (cd "$script_dir/../../.." && pwd)
 }
 

@@ -25,6 +25,9 @@ done
 
 # Get script directory and load common functions
 SCRIPT_DIR="$(CDPATH="" cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+# Not followed: get_feature_paths sets this script's variables through eval,
+# so following common.sh reports them as misspelled (SC2153).
+# shellcheck disable=SC1091
 source "$SCRIPT_DIR/common.sh"
 
 # Get all paths and variables from common functions

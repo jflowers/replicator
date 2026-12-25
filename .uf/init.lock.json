@@ -72,25 +72,31 @@
       "sha256": "9dc07661d5e13660b903866b3c804f783dd22f54475a486aec71a99998246724"
     },
     ".specify/scripts/bash/check-prerequisites.sh": {
-      "sha256": "ac3d9bfd836c4e873bfb8fb5d898ba4c1d2f80d3488c2298148408a3830ac8d1"
+      "sha256": "73bd5bc44dc122f139734dc4f7ee0f5c5d162bc2e7dbe79ffea1388158af6f8e",
+      "accepted": true
     },
     ".specify/scripts/bash/common.sh": {
-      "sha256": "a05d140bacabcf7a4bceb438a9f551787150d410a8804ca3b58e0d3b7c59d4b7"
+      "sha256": "6a890509350a7353805b905083a0d2ecd95f617a82ba3953cb1da5621cfc1c08",
+      "accepted": true
     },
     ".specify/scripts/bash/create-new-feature.sh": {
-      "sha256": "1a06ff6b3124a2b3ecbd15230d830b11802fe0192413fc267d6751c92456a39d"
+      "sha256": "62c43d5af645297bda1bd7993f98a71033a248bf7df8f16bc1032be2b3a8d836",
+      "accepted": true
     },
     ".specify/scripts/bash/markdown_sections.py": {
       "sha256": "b41b20010768e571ac007ecf6674be1df03f859a01e115ef8860dcf6932a4703"
     },
     ".specify/scripts/bash/resolve-template.sh": {
-      "sha256": "829e227096abc8bf0889889ec9f792f503ca5d395b7836a8a7eb739ee75214e7"
+      "sha256": "ccae65fdd930501c296bc02ca870e20714b6380f75cdd0b0e1b0f2dc253a3d0f",
+      "accepted": true
     },
     ".specify/scripts/bash/setup-plan.sh": {
-      "sha256": "e70b9a9d61657adcef5a531d0909921079c581236b3e7f2b4b63d44b62d8b4ce"
+      "sha256": "886dcf51644d32d28b61e9e3593f083acd33d333c3980f7c326a850431b8179a",
+      "accepted": true
     },
     ".specify/scripts/bash/setup-tasks.sh": {
-      "sha256": "cf6e99575a24b64ac01ffa3a50a40971ba95e3c1ec269b9a6dc3e35bbbb09191"
+      "sha256": "2e6958c412286d3bf9a34cf2192eaa853cc64aaf7d9e6afbed176984a56124b8",
+      "accepted": true
     }
   }
 }
